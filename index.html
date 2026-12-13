@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>فرح أحمد وD — ١٧ ديسمبر ٢٠٢٦</title>
-<meta name="description" content="بأمر الحب… صدر المرسوم السامي بإعلان زفاف أحمد وD — الخميس ١٧ ديسمبر ٢٠٢٦، من ٨ حتى ١١ مساءً، فيلا جاردن.">
+<title>فرح أحمد وD — ٧ يناير ٢٠٢٧</title>
+<meta name="description" content="بأمر الحب… صدر المرسوم السامي بإعلان زفاف أحمد وD — الخميس ٧ يناير ٢٠٢٧، من ٨ حتى ١١ مساءً، فيلا جاردن.">
 <meta property="og:title" content="فرح أحمد وD — بأمر الحب">
-<meta property="og:description" content="الخميس ١٧ ديسمبر ٢٠٢٦ · من ٨ حتى ١١ مساءً · فيلا جاردن">
+<meta property="og:description" content="الخميس ٧ يناير ٢٠٢٧ · من ٨ حتى ١١ مساءً · فيلا جاردن">
 <meta property="og:image" content="https://mohamed-sr-designer.github.io/dina-ahmed-royal/assets/og.jpg">
 <meta property="og:url" content="https://mohamed-sr-designer.github.io/dina-ahmed-royal/">
 <meta property="og:type" content="website">
@@ -115,7 +115,7 @@ footer .s{margin-top:8px;color:var(--muted);font-size:18px}
     <img src="assets/groom.webp" srcset="assets/groom-sm.webp 900w, assets/groom.webp 1086w" sizes="(max-width:600px) 100vw, 440px" alt="العريس أحمد" fetchpriority="high" width="1086" height="1448">
     <div class="dust"></div>
     <div class="in">
-      <p class="date">١٧ · ١٢ · ٢٠٢٦</p>
+      <p class="date">٧ · ١ · ٢٠٢٧</p>
       <h1 class="display gold">أحمد &amp; D</h1>
       <button class="btn-gold enter" id="enter">تفضلوا بالدخول</button>
     </div>
@@ -136,7 +136,7 @@ footer .s{margin-top:8px;color:var(--muted);font-size:18px}
         <p class="t reveal">صدر المرسوم السامي من مملكة القلوب<br>بإعلان زفاف</p>
         <h2 class="display gold reveal">فرح أحمد وD</h2>
         <p class="m reveal">ويُؤمَر الأهل والأحبة بالحضور<br>لمشاركتنا ليلة العمر، فحضوركم أمرٌ لا يُرَد</p>
-        <div class="reveal"><div class="seal display">أ د</div><p class="stamp">خُتِم بختم الحب · ١٧ ديسمبر ٢٠٢٦</p></div>
+        <div class="reveal"><div class="seal display">أ د</div><p class="stamp">خُتِم بختم الحب · ٧ يناير ٢٠٢٧</p></div>
       </div>
     </section>
 
@@ -151,7 +151,7 @@ footer .s{margin-top:8px;color:var(--muted);font-size:18px}
     <section class="sec">
       <h3 class="display gold reveal">تفاصيل الحفل</h3>
       <div class="box reveal"><small>اليوم</small><p>الخميس</p></div>
-      <div class="box reveal"><small>التاريخ</small><p>١٧ ديسمبر ٢٠٢٦</p></div>
+      <div class="box reveal"><small>التاريخ</small><p>٧ يناير ٢٠٢٧</p></div>
       <div class="box reveal"><small>الساعة</small><p>من ٨ حتى ١١ مساءً</p></div>
       <div class="box reveal"><small>المكان</small><p>فيلا جاردن</p></div>
       <div class="reveal">
@@ -210,14 +210,14 @@ $('#enter').onclick=()=>{
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 $$('.reveal').forEach((el,i)=>{if(el.closest('.decree'))el.style.transitionDelay=(i*.12)+'s';io.observe(el)});
 
-const target=new Date('2026-12-17T20:00:00+02:00').getTime(),ar=n=>n.toLocaleString('ar-EG');
+const target=new Date('2027-01-07T20:00:00+02:00').getTime(),ar=n=>n.toLocaleString('ar-EG');
 const tick=()=>{const d=Math.max(0,target-Date.now());const v={d:Math.floor(d/864e5),h:Math.floor(d/36e5)%24,m:Math.floor(d/6e4)%60,s:Math.floor(d/1e3)%60};
   $$('#cd b').forEach(b=>b.textContent=ar(v[b.dataset.k]))};
 tick();setInterval(tick,1000);
 
 const MAP='https://maps.app.goo.gl/fZn3Eqn1c227mUbe9';
-$('#gcal').href='https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:'فرح أحمد وD',dates:'20261217T180000Z/20261217T210000Z',details:'بأمر الحب، تشرفنا دعوتكم لحضور حفل زفاف أحمد وD',location:'Villa Garden - '+MAP});
-$('#ics').href=URL.createObjectURL(new Blob([['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AhmedD//AR','BEGIN:VEVENT','UID:ahmed-royal-20261217@invite','DTSTAMP:20261208T000000Z','DTSTART:20261217T180000Z','DTEND:20261217T210000Z','SUMMARY:فرح أحمد وD','LOCATION:Villa Garden','DESCRIPTION:'+MAP,'BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY','DESCRIPTION:بكرة فرح أحمد وD','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n')],{type:'text/calendar'}));
+$('#gcal').href='https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:'فرح أحمد وD',dates:'20270107T180000Z/20270107T210000Z',details:'بأمر الحب، تشرفنا دعوتكم لحضور حفل زفاف أحمد وD',location:'Villa Garden - '+MAP});
+$('#ics').href=URL.createObjectURL(new Blob([['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AhmedD//AR','BEGIN:VEVENT','UID:ahmed-royal-20270107@invite','DTSTAMP:20261208T000000Z','DTSTART:20270107T180000Z','DTEND:20270107T210000Z','SUMMARY:فرح أحمد وD','LOCATION:Villa Garden','DESCRIPTION:'+MAP,'BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY','DESCRIPTION:بكرة فرح أحمد وD','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n')],{type:'text/calendar'}));
 })();
 </script>
 </body>
